@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Lenovo",
+        "brand": "lenovo",
+        "price": "234143",
+        "type": "Smartfon"
+    },
+    {
+        "name": "Galaxy",
+        "brand": "Samsung",
+        "price": "123124.324",
+        "type": "Table_PC"
+    },
+    {
+        "name": "Table PC",
+        "brand": "Apple",
+        "price": "900",
+        "type": "Noutbuk"
+    },
+    {
+        "name": "sdafasf",
+        "brand": "gadr",
+        "price": "32145132",
+        "type": "adfagf"
+    }
+]
